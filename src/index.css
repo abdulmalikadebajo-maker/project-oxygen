@@ -1,0 +1,17 @@
+:root {
+  font-family: Inter, "Segoe UI", sans-serif;
+  color: #1d2a24;
+  background: #f4f6f3;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --green: #2f6b54;
+  --green-dark: #244e40;
+  --line: #e5e9e4;
+  --muted: #738078;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input { font: inherit; }
+button { cursor: pointer; }
